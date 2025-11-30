@@ -24,6 +24,7 @@ export default function ReviewCard({ review }: ReviewCardProps) {
             alt={review.name}
             fill
             className="object-cover"
+            sizes="56px"
           />
         </div>
 

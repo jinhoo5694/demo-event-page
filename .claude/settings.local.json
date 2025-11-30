@@ -7,7 +7,9 @@
       "Bash(cat:*)",
       "Bash(kill:*)",
       "Bash(pkill:*)",
-      "Bash(PORT=3001 npm run dev:*)"
+      "Bash(PORT=3001 npm run dev:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill:*)"
     ],
     "deny": [],
     "ask": []
