@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="#009e9e"/>
+
+  <!-- Airplane icon -->
+  <g transform="translate(100, 140)">
+    <path d="M312 192L184 120L88 144L144 192L88 232L104 256L176 232L224 264L280 240L224 192L312 192Z"
+          fill="white"
+          stroke="white"
+          stroke-width="8"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+    <circle cx="280" cy="192" r="16" fill="#ff9800"/>
+  </g>
+
+  <!-- Text -->
+  <text x="256" y="400"
+        font-family="system-ui, -apple-system, sans-serif"
+        font-size="120"
+        font-weight="bold"
+        fill="white"
+        text-anchor="middle">여행</text>
+</svg>
