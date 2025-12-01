@@ -11,7 +11,7 @@ interface TimeLeft {
 }
 
 export function useCountdown(targetDate: Date): TimeLeft {
-  const calculateTimeLeft = (): TimeLeft => {
+  const [timeLeft, setTimeLeft] = useState<TimeLeft>(() => {
     const difference = targetDate.getTime() - new Date().getTime();
 
     if (difference <= 0) {
@@ -31,11 +31,31 @@ export function useCountdown(targetDate: Date): TimeLeft {
       seconds: Math.floor((difference / 1000) % 60),
       isExpired: false,
     };
-  };
-
-  const [timeLeft, setTimeLeft] = useState<TimeLeft>(calculateTimeLeft());
+  });
 
   useEffect(() => {
+    const calculateTimeLeft = (): TimeLeft => {
+      const difference = targetDate.getTime() - new Date().getTime();
+
+      if (difference <= 0) {
+        return {
+          days: 0,
+          hours: 0,
+          minutes: 0,
+          seconds: 0,
+          isExpired: true,
+        };
+      }
+
+      return {
+        days: Math.floor(difference / (1000 * 60 * 60 * 24)),
+        hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
+        minutes: Math.floor((difference / (1000 * 60)) % 60),
+        seconds: Math.floor((difference / 1000) % 60),
+        isExpired: false,
+      };
+    };
+
     const timer = setInterval(() => {
       setTimeLeft(calculateTimeLeft());
     }, 1000);

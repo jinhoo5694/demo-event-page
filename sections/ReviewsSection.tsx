@@ -7,7 +7,7 @@ import ReviewCard from '@/components/ReviewCard';
 export default function ReviewsSection() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
-  const autoSlideRef = useRef<NodeJS.Timeout>();
+  const autoSlideRef = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
 
   const itemsPerPage = {
     mobile: 1,

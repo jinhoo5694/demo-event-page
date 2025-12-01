@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { faqs, faqCategories, FAQ } from '@/data/faqs';
+import { faqs, faqCategories } from '@/data/faqs';
 import Accordion from '@/components/Accordion';
 
 export default function FAQSection() {

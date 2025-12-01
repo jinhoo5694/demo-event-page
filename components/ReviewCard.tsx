@@ -61,7 +61,7 @@ export default function ReviewCard({ review }: ReviewCardProps) {
       {/* Comment */}
       <div className="flex-1">
         <p className="text-gray-700 leading-relaxed line-clamp-4">
-          "{review.comment}"
+          &ldquo;{review.comment}&rdquo;
         </p>
       </div>
 
